@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "train_size": 50000,
+  "val_size": 10000,
+  "batch_size": 128,
+  "epochs": 20,
+  "optimizer": "SGD",
+  "lr": 0.01,
+  "momentum": 0.9,
+  "loss": "CrossEntropyLoss",
+  "mlp_hidden_sizes": [
+    256,
+    128
+  ],
+  "mlp_activation": "ReLU",
+  "normalize_mean": 0.28574639558792114,
+  "normalize_std": 0.3528829514980316,
+  "device": "cpu",
+  "python": "3.13.0",
+  "torch": "2.16.0+cpu",
+  "parameters": {
+    "linear": 7850,
+    "mlp": 235146
+  },
+  "training_seconds": {
+    "linear": 307.14670491218567,
+    "mlp": 352.76611590385437
+  }
+}
