@@ -1,6 +1,6 @@
-torch
-torchvision
-numpy
-matplotlib
-scikit-learn
-jupyter
+jupyter==1.1.1
+matplotlib==3.11.2
+numpy==2.5.5
+scikit-learn==1.10.0
+torch==2.16.0
+torchvision==0.29.2
