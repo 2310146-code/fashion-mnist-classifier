@@ -1,0 +1,10 @@
+name,comparison,val_accuracy,macro_f1,total_params,trainable_params,train_seconds,sec_per_epoch,best_epoch,infer_seconds_val
+mlp_base,main,0.8953,0.8957,235146,235146,24.9,1.7,14,0.18
+cnn_base,main,0.9206,0.9205,421642,421642,653.7,43.6,15,4.32
+resnet18_ft,main,0.923,0.9232,11181642,8398858,2133.3,711.1,2,61.0
+cnn_depth1,A_depth,0.9144,0.9152,804554,804554,386.2,25.7,8,2.4
+cnn_base,A_depth,0.9206,0.9205,421642,421642,653.7,43.6,15,4.32
+cnn_depth3,A_depth,0.9221,0.9229,241546,241546,894.2,59.6,12,5.31
+cnn_base,B_regularization,0.9206,0.9205,421642,421642,653.7,43.6,15,4.32
+cnn_bn,B_regularization,0.9207,0.9213,421834,421834,908.6,60.6,9,4.92
+cnn_dropout,B_regularization,0.9223,0.9225,421642,421642,737.5,49.2,15,4.03

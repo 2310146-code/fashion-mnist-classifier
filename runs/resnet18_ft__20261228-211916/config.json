@@ -1,0 +1,29 @@
+{
+  "name": "resnet18_ft",
+  "group": "modern_cnn",
+  "experiment": "",
+  "seed": 42,
+  "split_seed": 42,
+  "train_size": 50000,
+  "val_size": 10000,
+  "epochs": 3,
+  "batch_size": 128,
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0,
+  "input": "unit_range",
+  "train_subset": null,
+  "val_subset": null,
+  "patience": null,
+  "model": {
+    "type": "resnet18",
+    "pretrained": true,
+    "input_size": 64,
+    "trainable": [
+      "layer4",
+      "fc"
+    ]
+  },
+  "config_hash": "bcec6fff"
+}

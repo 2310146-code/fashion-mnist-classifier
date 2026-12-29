@@ -1,0 +1,24 @@
+{
+  "name": "cnn_bn",
+  "group": "custom_cnn",
+  "experiment": "B_regularization",
+  "seed": 42,
+  "split_seed": 42,
+  "epochs": 15,
+  "batch_size": 128,
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0,
+  "input": "train_stats",
+  "model": {
+    "type": "cnn",
+    "conv_channels": [
+      32,
+      64
+    ],
+    "batchnorm": true,
+    "dropout": 0.0,
+    "dense_units": 128
+  }
+}

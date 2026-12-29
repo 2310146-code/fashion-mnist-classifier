@@ -1,0 +1,9 @@
+{
+  "val_accuracy": 0.9144,
+  "macro_precision": 0.9163255584921401,
+  "macro_recall": 0.9151304001905902,
+  "macro_f1": 0.9152301968537632,
+  "best_epoch": 8,
+  "best_val_loss": 0.237524015468359,
+  "infer_seconds_val": 2.3997793197631836
+}

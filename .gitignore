@@ -2,3 +2,5 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 .venv/
+runs_smoke/
+runs/resnet18_ft__*/best.pt

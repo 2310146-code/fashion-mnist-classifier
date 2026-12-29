@@ -1,0 +1,8 @@
+timestamp,name,group,experiment,model_type,seed,epochs_run,batch_size,optimizer,lr,config_hash,total_params,trainable_params,train_seconds,sec_per_epoch,best_epoch,best_val_loss,val_accuracy,macro_precision,macro_recall,macro_f1,infer_seconds_val,device,torch_version,run_dir
+2026-12-28T20:18:35,mlp_base,baseline,,mlp,42,15,128,sgd,0.01,c0201536,235146,235146,24.9,1.7,14,0.3028,0.8953,0.8956,0.8964,0.8957,0.18,cpu,2.16.0+cpu,runs\mlp_base__20261228-201809
+2026-12-28T20:29:40,cnn_base,custom_cnn,A_depth;B_regularization,cnn,42,15,128,sgd,0.01,ed6d18bf,421642,421642,653.7,43.6,15,0.2236,0.9206,0.9208,0.9213,0.9205,4.32,cpu,2.16.0+cpu,runs\cnn_base__20261228-201841
+2026-12-28T20:36:15,cnn_depth1,custom_cnn,A_depth,cnn,42,15,128,sgd,0.01,82489cd4,804554,804554,386.2,25.7,8,0.2375,0.9144,0.9163,0.9151,0.9152,2.4,cpu,2.16.0+cpu,runs\cnn_depth1__20261228-202946
+2026-12-28T20:51:22,cnn_depth3,custom_cnn,A_depth,cnn,42,15,128,sgd,0.01,1ae6b935,241546,241546,894.2,59.6,12,0.2221,0.9221,0.9238,0.923,0.9229,5.31,cpu,2.16.0+cpu,runs\cnn_depth3__20261228-203621
+2026-12-28T21:06:42,cnn_bn,custom_cnn,B_regularization,cnn,42,15,128,sgd,0.01,8ae96875,421834,421834,908.6,60.6,9,0.2323,0.9207,0.9223,0.9209,0.9213,4.92,cpu,2.16.0+cpu,runs\cnn_bn__20261228-205128
+2026-12-28T21:19:10,cnn_dropout,custom_cnn,B_regularization,cnn,42,15,128,sgd,0.01,d87f7202,421642,421642,737.5,49.2,15,0.2188,0.9223,0.9222,0.9235,0.9225,4.03,cpu,2.16.0+cpu,runs\cnn_dropout__20261228-210648
+2026-12-28T21:55:51,resnet18_ft,modern_cnn,,resnet18,42,3,128,sgd,0.01,bcec6fff,11181642,8398858,2133.3,711.1,2,0.2198,0.923,0.9242,0.9234,0.9232,61.0,cpu,2.16.0+cpu,runs\resnet18_ft__20261228-211916

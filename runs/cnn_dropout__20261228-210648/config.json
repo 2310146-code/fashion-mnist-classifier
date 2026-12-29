@@ -1,0 +1,30 @@
+{
+  "name": "cnn_dropout",
+  "group": "custom_cnn",
+  "experiment": "B_regularization",
+  "seed": 42,
+  "split_seed": 42,
+  "train_size": 50000,
+  "val_size": 10000,
+  "epochs": 15,
+  "batch_size": 128,
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0,
+  "input": "train_stats",
+  "train_subset": null,
+  "val_subset": null,
+  "patience": null,
+  "model": {
+    "type": "cnn",
+    "conv_channels": [
+      32,
+      64
+    ],
+    "batchnorm": false,
+    "dropout": 0.3,
+    "dense_units": 128
+  },
+  "config_hash": "d87f7202"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "mlp_base",
+  "group": "baseline",
+  "experiment": "",
+  "seed": 42,
+  "split_seed": 42,
+  "train_size": 50000,
+  "val_size": 10000,
+  "epochs": 15,
+  "batch_size": 128,
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0,
+  "input": "train_stats",
+  "train_subset": null,
+  "val_subset": null,
+  "patience": null,
+  "model": {
+    "type": "mlp",
+    "hidden_sizes": [
+      256,
+      128
+    ]
+  },
+  "config_hash": "c0201536"
+}
